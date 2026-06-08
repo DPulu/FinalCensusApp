@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Add Census</title>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+
+        <h1>Add New Census</h1>
+
+            <form action="/census" method="POST">
+
+                <label>Street</label>
+                <input type="text" name="street">
+
+                <label>City</label>
+                <input type="text" name="city">
+
+                <label>State</label>
+                <input type="text" name="state">
+
+                <label>Zip</label>
+                <input type="text" name="zip">
+
+                <label>Number of People</label>
+                <input type="number" name="people">
+
+                <label>Year</label>
+                <input type="number" name="year">
+
+                <label>Census Taker</label>
+                <input type="text" name="takerName">
+
+                <button type="submit">Save</button>
+
+            </form>
+    </body>
+</html>
